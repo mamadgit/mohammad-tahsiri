@@ -1271,6 +1271,42 @@ a:hover, button:hover, .menu-toggle:hover {
   margin-top: 30px;
 }
 
+.skills {
+  margin-top: 30px;
+}
+.skills .skills-list {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  -moz-column-gap: 40px;
+       column-gap: 40px;
+  row-gap: 12px;
+  margin: 10px 0 0;
+  font-family: "nian";
+  font-size: clamp(19px, 2.5vw, 25px);
+  line-height: 1.5;
+}
+.skills .skills-list dt {
+  font-weight: 700;
+  color: var(--text);
+}
+.skills .skills-list dt::after {
+  content: ":";
+}
+.skills .skills-list dd {
+  margin: 0;
+  color: var(--text);
+  word-spacing: 0.5em;
+}
+@media (max-width: 768px) {
+  .skills .skills-list {
+    grid-template-columns: 1fr;
+    row-gap: 0;
+  }
+  .skills .skills-list dt {
+    margin-top: 10px;
+  }
+}
+
 .education {
   margin-top: 30px;
 }
